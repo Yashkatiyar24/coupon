@@ -1308,7 +1308,20 @@
       "domain": "checkout.abbyy.com",
       "affiliateUrl": "https://www.anrdoezrs.net/click-101846058-4136885?url=https%3A%2F%2Fcheckout.abbyy.com%2F",
       "description": "Deals and coupon codes for ABBYY USA.",
-      "offers": []
+      "offers": [
+        {
+          "code": "DealOfTheYear2026",
+          "title": "FineReader PDF Deal Of The Year 2026 US - COUPON 50%",
+          "type": "code",
+          "expires": "2026-12-08"
+        },
+        {
+          "code": "DealOfTheYear2026",
+          "title": "FineReader PDF Deal Of The Year 2026 CA-EN - COUPON 50%",
+          "type": "code",
+          "expires": "2026-12-08"
+        }
+      ]
     },
     {
       "brand": "ANSI",
