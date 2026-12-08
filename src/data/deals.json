@@ -1310,22 +1310,10 @@
       "description": "Deals and coupon codes for ABBYY USA.",
       "offers": [
         {
-          "code": "DealOfTheYear2026",
-          "title": "FineReader PDF Deal Of The Year 2026 US - COUPON 50%",
-          "type": "code",
-          "expires": "2026-12-08"
-        },
-        {
           "code": "HOLIDAYS26",
           "title": "FineReader PDF Holiday Sale 2026 CA-EN - COUPON 30%",
           "type": "code",
           "expires": "2026-12-31"
-        },
-        {
-          "code": "DealOfTheYear2026",
-          "title": "FineReader PDF Deal Of The Year 2026 CA-EN - COUPON 50%",
-          "type": "code",
-          "expires": "2026-12-08"
         },
         {
           "code": "HOLIDAYS26",
